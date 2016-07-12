@@ -1,8 +1,8 @@
 Welcome to the pinocchio wiki!
 
 ### User Module
-* [Login and authentication] for all (Authentication)
-* [Navigation page] for users (https://github.com/MatthiasHarvey/pinocchio/wiki/Navigation)
+* [Login and authentication](Authentication) for all
+* [Navigation page] (Navigation) for users 
 * Navigation page (admins)
 * Profile page (all)
 * CRUD users (admins)
