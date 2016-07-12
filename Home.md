@@ -1,12 +1,25 @@
 Welcome to the pinocchio wiki!
 
 ### User Module
-* Login and authentication (all)
+* [Login and authentication] (all)
 * Navigation page (users)
 * Navigation page (admins)
 * Profile page (all)
-* Manage users (admins)
+* CRUD users (admins)
+
 ### Survey Module
+* CRUD Quenstions (admin)
+* CRUD Surveys (admin)
 * Live view and answer surveys (users)
 * Preview and mock answer of survey (admins)
+
 ### Teams Module
+* CRUD Rounds (admin)
+* CRUD Teams (admin)
+* View own teams (user)
+
+### Notification Module
+* Alert on round events
+* OTP When account is created or password reset
+
+### Reporting Module
