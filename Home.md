@@ -1,7 +1,7 @@
 Welcome to the pinocchio wiki!
 
 ### User Module
-* [Login and authentication] (all)
+* [Login and authentication] (../Authentication)
 * Navigation page (users)
 * Navigation page (admins)
 * Profile page (all)
