@@ -10,7 +10,7 @@ Welcome to the pinocchio wiki!
 ### Survey Module
 * CRUD Quenstions (admin)
 * CRUD Surveys (admin)
-* [View a survey]
+* [View a survey] (Surveys)
 * [Respond to a survey]
 
 ### Teams Module
