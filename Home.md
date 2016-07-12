@@ -1,7 +1,7 @@
 Welcome to the pinocchio wiki!
 
 ### User Module
-* [Login and authentication] (Authentication)
+* [Login and authentication] for all (Authentication)
 * [Navigation page] for users (https://github.com/MatthiasHarvey/pinocchio/wiki/Navigation)
 * Navigation page (admins)
 * Profile page (all)
@@ -10,8 +10,8 @@ Welcome to the pinocchio wiki!
 ### Survey Module
 * CRUD Quenstions (admin)
 * CRUD Surveys (admin)
-* Live view and answer surveys (users)
-* Preview and mock answer of survey (admins)
+* [View a survey]
+* [Respond to a survey]
 
 ### Teams Module
 * CRUD Rounds (admin)
