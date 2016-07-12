@@ -1,7 +1,7 @@
 Welcome to the pinocchio wiki!
 
 ### User Module
-* [Login and authentication] (../Authentication)
+* [Login and authentication] (https://github.com/MatthiasHarvey/pinocchio/wiki/Authentication)
 * [Navigation page] (users)
 * Navigation page (admins)
 * Profile page (all)
