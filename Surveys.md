@@ -9,8 +9,8 @@ When a survey is active for a particular user, the survey will be opened in edit
 
 When the user exits without saving the latest changes he should be prompted with an option to discard the changes or save them.
 
-When a survey is inactive (before opening date or after closing date) the survey is opened in view mode. In this mode the user can do the following
+When a survey is inactive (before opening date or after closing date) the survey is opened in view mode. In this mode the user can do the following:
 
-* View the summary reports for the questions for the team.
+* View the summary reports for the questions in the survey for his team.
 
  
