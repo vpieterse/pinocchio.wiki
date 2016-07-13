@@ -1,4 +1,4 @@
-A user uses his **user name** and password to log in. The password is either a saved password or a one time password (OTP). Refer to  
+A user uses his user name and password to log in. The password is either a saved password or a one time password (OTP). Refer to [User profile] (User profile) for more detail about the user name. 
 
 ### Login
 * When logging in with OTP, one is required to enter a password which is saved for future use.
