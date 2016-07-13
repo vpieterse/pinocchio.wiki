@@ -1,4 +1,4 @@
-The profile page can be used to edit the fields in the user record.
+The main use of the profile page is to allow users to find contact details of other users in the syste. The page can also be used to edit the fields in the user record.
 
 Each user has the following detail associated with his account
 
@@ -9,7 +9,7 @@ Each user has the following detail associated with his account
 * Surname
 * Cell number
 * Email address
-* [Password] (Password)
+* Password
 
 A user is one of two kinds
 
