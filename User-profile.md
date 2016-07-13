@@ -2,13 +2,13 @@ The profile page can be used to edit the fields in the user record.
 
 Each user ha the following detail associated with his account
 
+* [User name] (User name)
 * Title
 * Initials
 * First name
 * Surname
 * Cell number
 * Email address
-* Student number
 * Password
 
 A user is one of two kinds
