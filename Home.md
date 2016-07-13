@@ -4,7 +4,7 @@ Welcome to the pinocchio wiki!
 * [Login and authentication](Authentication) for all
 * [Navigation page] (Navigation) for users 
 * Navigation page (admins)
-* Profile page (all)
+* [Profile page] (User profile) for all
 * CRUD users (admins)
 
 ### Survey Module
