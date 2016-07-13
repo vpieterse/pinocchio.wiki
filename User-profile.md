@@ -16,4 +16,4 @@ A user is one of two kinds
 * Admin
 * User
 
-The profile page allows a user to edit his own cell number and e-mail address. Admins can edit any field of any user except the password. A password can be changed by requesting the password to be reset. Read more about this in [Authentication] (Authentication). 
+The profile page allows a user to edit his own cell number and e-mail address. Admins can edit any field of any user except the password. A password can be changed by requesting the password to be reset. Read more about this on the [authentication] (Authentication) page. 
