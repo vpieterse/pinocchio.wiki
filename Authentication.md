@@ -1,7 +1,7 @@
-The functions for login and authentication are:
+A user uses his **user name** and password to log in. The password is either a saved password or a one time password (OTP). Refer to  
 
 ### Login
-* When logging in with OTP one is required to enter a password which is saved for future use.
+* When logging in with OTP, one is required to enter a password which is saved for future use.
 * When logging in wit a set password, the user is presented with the appropriate navigation page
 
 ### Set password
