@@ -10,6 +10,6 @@ When a round is selected a user can select to perform the following actions
 
 * View a list of the team members of his team for the round
 * Open the personal profile page of any member (read only)
-* Open the survey for the round
+* Open the [survey](Surveys) for the round
   
 
