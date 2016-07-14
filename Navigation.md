@@ -2,9 +2,8 @@
 
 When a user has succesfully logged in he can navigate to perform any of the following tasks
  
-* View and edit personal [profile page] (User profile)
-* View all rounds
-* Pick a round
+* View and edit his personal [profile page] (User profile)
+* View all [rounds] (Rounds) and pick a round
 
 When a round is selected a user can select to perform the following actions
 
@@ -14,13 +13,11 @@ When a round is selected a user can select to perform the following actions
   
 ### Navigation page for admins
 
-When an admin has succesfully logged in he can navigate to perform any of the following tasks
- 
-* View and edit personal profile page
-* View and edit rounds
+When an admin has succesfully logged in he can navigate view and edit all of the following
 
-When a round is selected a user can select to perform the following actions
-
-* View a list of the team members of his team for the round
-* Open the personal profile page of any member (read only)
-* Open the [survey](Surveys) for the round
+* [Users] (User management)
+* [Profiles] (User profile) of any user
+* [Rounds] (Round manager) 
+* [Teams] (Team builder)
+* [Questions] (Question bank)
+* [Surveys] (Surveys) for the round
