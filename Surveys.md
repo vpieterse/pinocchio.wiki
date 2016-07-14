@@ -11,6 +11,7 @@ When the user exits without saving the latest changes he should be prompted with
 
 When a survey is inactive (before opening date or after closing date) the survey is opened in view mode. In this mode the user can do the following:
 
-* View the summary reports for the questions in the survey for his team.
+*  View the final responses he provided before the closing date of the survey 
+*  View the summary reports for the questions in the survey for his team.
 
  
