@@ -1,3 +1,5 @@
+Questoinnaires typically consists of questions saved in a [question bank] (Questoins). Different types of questions can be used, for example multiple choice, single field or paragraph. For any question the admin has the option to ask it stand-alone or per member in the team.
+
 When a questionaire is opened the user's responses that were previously saved is loaded. The most recent responses (if any) that were saved is shown.
 
 A questoinnaire is associated with a round. If the current date is within the scope of the round, the questoinnaire is active. When a questoinnaire is active for the particular user, the questoinnaire will be opened in edit mode. In this mode the user can do the following:
