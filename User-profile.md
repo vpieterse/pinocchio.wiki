@@ -1,15 +1,15 @@
-The main use of the profile page is to allow users to find contact details of other users in the syste. The page can also be used to edit the fields in the user record.
+The main use of the profile page is to allow users to find contact details of other users in the system. The page can also be used to edit the fields in the user record with the exception of the user name and the password. See the [authentication module] (Authentication) for more detail on these fields.
 
 Each user has the following detail associated with his account
 
-* [User name] (User name)
+* User name
+* Password
 * Title
 * Initials
 * First name
 * Surname
 * Cell number
 * Email address
-* Password
 
 A user is one of two kinds
 
