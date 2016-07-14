@@ -1,4 +1,8 @@
-A user uses his [user name](User name) and [password](Password) to log in. The password is either a saved password or a one time password (OTP).
+A user uses his user name and password to log in. Both these are part of a user record.  
+
+The user name is an *unique* character string that is used for identifying users in the system. Any character string may be used. Samples of user names may be personnell numbers, passport numbers, ID numbers, student numbers or e-mail addresses. A user name is assigned when a user is created and is never changed.
+
+Passwords are saved in encrypted format. The password is either a saved password or a one time password (OTP). An OTP is assigned when a user is created or when a saved password needs to be reset. An OTP is overriden with a saved pasword immediatly after the user has logged in with his OTP.
 
 ### Login
 * An OTP can only be used once. After logging in with an OTP, the user is prompted to enter a new password which is saved for future use, before moving on the the appropriate navigation page.
