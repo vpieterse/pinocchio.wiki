@@ -1,2 +1,0 @@
-The user name is an *unique* character string that is used for identifying users in the system. Any character string may be used. Samples of user names may be personnell numbers, passport numbers, ID numbers, student numbers or e-mail addresses.
- 
