@@ -1,4 +1,4 @@
-A user uses his user name and password to log in. Both these are part of a user record.  
+A user uses his user name and password to log in. Both these are part of a [user record] (user Profile).  
 
 The user name is an *unique* character string that is used for identifying users in the system. Any character string may be used. Samples of user names may be personnell numbers, passport numbers, ID numbers, student numbers or e-mail addresses. A user name is assigned when a user is created and is never changed.
 
