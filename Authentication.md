@@ -6,7 +6,7 @@ Passwords are saved in encrypted format using the [built-in Jango function] (htt
 
 ### Login
 * An OTP can only be used once. After logging in with an OTP, the user is prompted to enter a new password which is saved for future use, before moving on the the appropriate navigation page.
-* When logging in with a saved password, the user is presented with the appropriate navigation page
+* When logging in with a SP, the user is presented with the appropriate navigation page
 
 ### Set password
 * When an admin creates a new user, a OTP is sent to the user
