@@ -10,9 +10,9 @@ One can create a single user by typing in all the neccessary fields required for
 
 One can also create a batch of users via csv upload. The csv file should be in the following format:
  
-A header row with the following names in this order:
+> A header row with the following names in this order:
 UserName, Title, Initials, FirstName, Surname, CellNumber, EmailAddress, Status
 
-Any number of rows with values for each of the mentioned fields. All values are required except CellNumber.
+> Any number of rows with values for each of the mentioned fields. All values are required except CellNumber.
 
 
