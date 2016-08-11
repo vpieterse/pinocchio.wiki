@@ -17,6 +17,6 @@ One can also create a batch of users via csv upload. The csv file should be a co
 
 > Any number of rows with values for each of the mentioned fields. All values are required except CellNumber.
 
-When a new user is created, a OTP password is created for the user. The user gets an OTP via e-mail to login.
+When a new user is created, a OTP password is created for the user. The user gets an OTP via e-mail to login. More detail about passwords is described on the [Authentication] (Authentication) page.
 
 More detail about the fields is described on the [User profile] (User profile) page
