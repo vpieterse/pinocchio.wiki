@@ -12,7 +12,7 @@ The system consists of the following modules:
 * [Login and authentication](Authentication) 
 * [Navigation page] (Navigation) 
 * [Profile page] (User profile)
-* CRUD [users] (User Admin)
+* CRUD [users] (User Management)
 
 ### Survey Module
 * CRUD Quenstions 
