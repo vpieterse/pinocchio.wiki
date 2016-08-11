@@ -16,4 +16,6 @@ A user is one of two kinds
 * Admin
 * User
 
+When editing or creating users using a dialog, the kind of user is selected from a dropdown list. When creating users using a csv the type of user is specified with the single upparcase character 'A' for Admin and 'S' for standard user. 
+
 The profile page allows a user to edit his own cell number and e-mail address. Admins can edit any field of any user except the password. A password can be changed by requesting the password to be reset. Read more about this on the [authentication] (Authentication) page. 
