@@ -1,7 +1,11 @@
-The user admin page is accissable only if the person logged in has admin rights. It provides access to the following functionality
+The user admin page is accessable only if the person logged in has admin rights. It provides access to the following functionality
 
 * Create users
 * Read users
 * Update users
 * Delete users
+ 
+## Create users
+One can create a single user by typing in all the neccessary fields required for the user profile using a dialog page.
+One can also create a batch of users via csv upload. The csv file should be in the following format:
  
