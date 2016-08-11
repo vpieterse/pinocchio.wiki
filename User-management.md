@@ -13,7 +13,7 @@ One can create a single user by typing in all the neccessary fields required for
 One can also create a batch of users via csv upload. The csv file should be a comma seperated text file in the following format:
  
 > A header row with the following names in this order:
-> UserName, Title, Initials, FirstName, Surname, CellNumber, EmailAddress, Status
+> Title, Initials, FirstName, Surname, CellNumber, EmailAddress, UserName, Status
 
 > Any number of rows with values for each of the mentioned fields. All values are required except CellNumber.
 
@@ -24,3 +24,7 @@ More detail about the fields is described on the [User profile] (User profile) p
 ### Read users
 
 The admin user is presented with a list of users that can be sorted, searched and filtered. The interface also allows easy navigation to a specific user in order to edit or delete such user. 
+
+### Update users
+
+When a user is selected to be updataed a dialog, populated with the current values of all fields, opens. The user can edit any of the presented fields and save the changes.
