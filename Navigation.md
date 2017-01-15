@@ -1,6 +1,6 @@
 ### Navigation page for users
 
-When a user has succesfully logged in he can navigate to perform any of the following tasks
+When a user has successfully logged in he can navigate to perform any of the following tasks
  
 * View and edit his personal [profile page] (User profile)
 * View all [rounds] (Rounds) and pick a round
@@ -13,7 +13,7 @@ When a round is selected a user can select to perform the following actions
   
 ### Navigation page for admins
 
-When an admin has succesfully logged in he can navigate view and edit all of the following
+When an admin has successfully logged in he can navigate view and edit all of the following
 
 * [Users] (User management)
 * [Profiles] (User profile) of any user
