@@ -1,4 +1,6 @@
-The main use of the profile page is to allow users to find contact details of other users in the system. The page can also be used to edit the fields in the user record with the exception of the user name and the password. See the [authentication module] (Authentication) for more detail on these fields.
+The main use of the profile page is to allow users to find contact details of other users in the system. Access to profiles of other users are authenticated through the [rounds] (Rounds) interface. Ususally profiles are displayed res-only.
+
+The page can also be used to edit the fields in the user record with the exception of the user name and the password. See the [authentication module] (Authentication) for more detail on these fields.
 
 Each user has the following detail associated with his account
 
