@@ -4,7 +4,7 @@ The page can also be used to edit the fields in the user record with the excepti
 
 Each user has the following detail associated with his account
 
-* User name
+* User name - used as userId
 * Password
 * Title
 * Initials
@@ -15,9 +15,9 @@ Each user has the following detail associated with his account
 
 A user is one of two kinds
 
-* Admin
-* User
+* Admin - indicded with 'A' in the status field.
+* User - indicated with 'U' in the status field.
 
-When editing or creating users using a dialog, the kind of user is selected from a dropdown list. When creating users using a csv the type of user is specified with the single upparcase character 'A' for Admin and 'U' for User. 
+When editing or creating users using a dialog, the kind of user is selected from a dropdown list. Only normal users can be created through the interface for creating users in bulk using a csv. 
 
 The profile page allows a user to edit his own cell number and e-mail address. Admins can edit any field of any user except the username and password. The username is never changed. A password can be changed by requesting the password to be reset. Read more about this on the [authentication] (Authentication) page. 
