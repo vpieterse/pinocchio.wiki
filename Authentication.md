@@ -16,3 +16,10 @@ Passwords are saved in encrypted format using the [built-in Jango function] (htt
 
 ### Reset password of a user
 * When an admin request to reset someone's pasword, the user gets an OTP via e-mail to login.
+
+### Create user using a user-interface
+The admin user may access a user-interface to enter detail to create a new user. The form should verify that all required fields have data and then create the user. A OTP is automatically e-mailed to the e-mail address specified for the user. If the e-mail is invalid the user will simply not receive the mail. An Admin user will be able to update the e-mail address using the interface to update user details and request a reset-password to regenerate a new OTP sent to the updated e-mail address.
+
+The type of user should be specified using a dropdown list.
+
+### Create users using a csv upload
