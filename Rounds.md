@@ -18,8 +18,9 @@ The admin user is presented with a complete list of all rounds. For each of thes
 * Round description - can edit
 * Starting date - can edit
 * Ending date - can edit
-* Questionnaire 
-+ can navigate to an edit page to edit the questionnaire
-+ can select another questionaire
-+ can create a new questionnaire, which will automatically be associated with the round.
 * Can navigate directly to the teams page associated with the round.
+* Questionnaire:
+    The following should be possible in terms of the questionnaire associated with the round 
+    + can navigate to an edit page to edit the questionnaire
+    + can select another questionaire
+    + can create a new questionnaire, which will automatically be associated with the round.
