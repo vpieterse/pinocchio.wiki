@@ -1,3 +1,4 @@
+### Model
 A round consists of the following detail
 * Round description
 * Starting date
@@ -6,6 +7,8 @@ A round consists of the following detail
 
 A user is associated with a round by being in a team that is associated with the round.
 
+### User interface
+
 The user is presented with a complete list of all rounds in which he is a member of a team associated with the round. For each of these the following should be shown
 * The description of the round
 * The due date of the round
@@ -13,6 +16,8 @@ The user is presented with a complete list of all rounds in which he is a member
 * A link to view all the members of his/her team associated with the round.
 
 If the round is active (current date is between starting time and ending time of the round) the user should be able to navigate to the associated questionnaire
+
+### Admin interface
 
 The admin user is presented with a complete list of all rounds. For each of these the following should be shown.
 * Round description - can edit
