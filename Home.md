@@ -9,7 +9,7 @@ Results typically consists of averages, counts and other statistical manipulatio
 The system consists of the following modules:
 
 ### User Module
-* [Login and authentication](Authentication) 
+* [Authentication](Authentication) 
 * [Navigation page] (Navigation) 
 * [Profile page] (User profile)
 * CRUD [users] (User Management)
