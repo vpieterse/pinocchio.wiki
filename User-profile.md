@@ -18,6 +18,6 @@ A user is one of two kinds
 * Admin - indicded with 'A' in the status field.
 * User - indicated with 'U' in the status field.
 
-When editing or creating users using a dialog, the kind of user is selected from a dropdown list. Only normal users can be created through the interface for creating users in bulk using a csv. 
+When editing or creating users using a dialog, the kind of user is selected from a dropdown list. Only normal users can be created through the interface for creating users in bulk using a csv. Read mor about creation of users in [Create Users](Create Users)
 
 The profile page allows a user to edit his own cell number and e-mail address. Admins can edit any field of any user except the username and password. The username is never changed. A password can be changed by requesting the password to be reset. Read more about this on the [authentication] (Authentication) page. 
