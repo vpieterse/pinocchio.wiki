@@ -23,4 +23,4 @@ The admin user is presented with a complete list of all rounds. For each of thes
     The following should be possible in terms of the questionnaire associated with the round 
     + can navigate to an edit page to edit the questionnaire
     + can select another questionaire
-    + can create a new questionnaire, which will automatically be associated with the round.
+    + can create a new questionnaire. If this option is executed, it should automatically be associated with the round.
