@@ -22,4 +22,9 @@ When a questoinnaire is inactive (before opening date or after closing date of t
 *  View the final responses he provided before the closing date of the round of the questoinnaire. 
 *  View the activated [reports] (Reports) for the questions in the questoinnaire.
 
+### Admin interface
+
+The admin interface to questionnaire is used to perform the following
+* Add a question
+* Re-order questions - i.e. move existing questions up and down
  
