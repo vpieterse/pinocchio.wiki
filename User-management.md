@@ -28,3 +28,9 @@ The admin user is presented with a list of users that can be sorted, searched an
 ### Update users
 
 When a user is selected to be updataed a dialog, populated with the current values of all fields, opens. The user can edit any of the presented fields and save the changes.
+### Create user using a user-interface
+The admin user may access a user-interface to enter detail to create a new user. The form should verify that all required fields have data and then create the user. A OTP is automatically e-mailed to the e-mail address specified for the user. If the e-mail is invalid the user will simply not receive the mail. An Admin user will be able to update the e-mail address using the interface to update user details and request a reset-password to regenerate a new OTP sent to the updated e-mail address.
+
+The type of user should be specified using a dropdown list.
+
+### Create users using a csv upload
