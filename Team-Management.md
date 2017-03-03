@@ -1,3 +1,43 @@
-The allocation of teams
+The team admin page is accessable only if the person logged in has admin rights. It provides access to the following functionality
 
-csv file specs
+* Create a new team
+* Add users to an existing team
+* Remove a member from ateam
+* Move members between teams
+* View teams
+
+### Create a new team
+
+A team is associated with a round. Teams can only be created for valid rounds.
+
+### Adding users to a team
+
+Only registered users can be added to teams
+
+### Allocating a batch of users to teams
+
+One can allocate a batch of users to teams via csv upload. Only existing users may be added to teams. If the csv refers to teams that does not exsist, the user should be prompted with an option to create such team.
+
+The csv file should be a comma seperated text file in the following format:
+ 
+> A header row with the following names in this order:
+> RoundName, TeamName, UserName
+
+> Any number of rows with values for each of the mentioned fields. All values are required.
+
+The moment an user has started the process to upload a csv file, the team tables should be locked for edits and should remain locked until the creation of the teams for the round is completed or the process is cancelled.
+
+The batch file is parsed and verified before actually creating the teams and allocating usres to the teams. The process stops at the first failure and produces an error message showing the detail of the problem. 
+> If the user does not exsit the user should be created first or removed from the current csv.
+> If the user already belongs to a team the entry in the csv should be removed.
+> If the problem is a non-exsiting team, the user has the option to create the team or to stop te process to fix the csv file. If a team is created the system should proceed with the validation process. 
+
+If the entire file passes a list of teams and the members that will be added to each team should be displayed. The displayed users are added to the teams once the admin confirmed. 
+
+### Show teams
+
+The admin user is presented with ....
+
+### Change team members
+
+The admin can ....
