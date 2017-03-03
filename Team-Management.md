@@ -28,9 +28,9 @@ The csv file should be a comma seperated text file in the following format:
 The moment an user has started the process to upload a csv file, the team tables should be locked for edits and should remain locked until the creation of the teams for the round is completed or the process is cancelled.
 
 The batch file is parsed and verified before actually creating the teams and allocating usres to the teams. The process stops at the first failure and produces an error message showing the detail of the problem. 
-> If the user does not exsit the user should be created first or removed from the current csv.
-> If the user already belongs to a team the entry in the csv should be removed.
-> If the problem is a non-exsiting team, the user has the option to create the team or to stop te process to fix the csv file. If a team is created the system should proceed with the validation process. 
+* If the user does not exsit the user should be created first or removed from the current csv.
+* If the user already belongs to a team the entry in the csv should be removed.
+* If the problem is a non-exsiting team, the user has the option to create the team or to stop te process to fix the csv file. If a team is created the system should proceed with the validation process. 
 
 If the entire file passes a list of teams and the members that will be added to each team should be displayed. The displayed users are added to the teams once the admin confirmed. 
 
