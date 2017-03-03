@@ -22,7 +22,7 @@ The system consists of the following modules:
 
 ### Teams Module
 * CRUD Rounds (admin)
-* CRUD Teams (admin)
+* CRUD [Teams] (Team Management)
 * View own teams (user)
 
 ### Notification Module
