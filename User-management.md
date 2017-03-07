@@ -19,9 +19,9 @@ The csv file should be a comma seperated text file in the following format:
  
 > A header row with the following names in this order:
 
-> title, initials, name, surname, email, cell, user_id, status
+> title, initials, name, surname, email, cell, user_id
 
-> Any number of rows with values for each of the mentioned fields. All values are required except CellNumber.
+> Any number of rows with values for each of the mentioned fields. All values are required except cell.
 
 The moment an user has started the process to upload a csv file, the user table should be locked for edits and should remain locked until the creation of the users is completed or the process is cancelled.
 
