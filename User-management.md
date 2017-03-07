@@ -18,7 +18,7 @@ One can create a batch of users via csv upload. All users that are created in th
 The csv file should be a comma seperated text file in the following format:
  
 > A header row with the following names in this order:
-> Title, Initials, FirstName, Surname, CellNumber, EmailAddress, UserName
+> title, initials, name, surname, email, cell, user_id, status
 
 > Any number of rows with values for each of the mentioned fields. All values are required except CellNumber.
 
