@@ -2,7 +2,7 @@ The team admin page is accessable only if the person logged in has admin rights.
 
 * Create a new team
 * Add users to an existing team
-* Remove a member from ateam
+* Remove a member from a team
 * Move members between teams
 * View teams
 
@@ -15,8 +15,11 @@ A team is associated with a round. Teams can only be created for valid rounds. T
 
 ### Adding users to a team
 
-Only registered users can be added to teams
+Only registered users that are not yet allocated to a team can be added to a team. To add a user to a team
+1. Select the team by clicking on its name in the teams panel
+2. Select a user in the user list
 
+### Remove a member from a team
 ### Allocating a batch of users to teams
 
 One can allocate a batch of users to teams via csv upload. Only existing users may be added to teams. If the csv refers to teams that does not exsist, the user should be prompted with an option to create such team.
