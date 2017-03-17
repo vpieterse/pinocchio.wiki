@@ -8,7 +8,10 @@ The team admin page is accessable only if the person logged in has admin rights.
 
 ### Create a new team
 
-A team is associated with a round. Teams can only be created for valid rounds.
+A team is associated with a round. Teams can only be created for valid rounds. To create a team:
+1. Select the round from the dropdown list of exsiting rounds or create a new round by clicking on the + button next to the dropdown list of rounds and fill in the details.
+2. In the teams panel click the + next to Add and provide a name for the team
+3. Once the team exsists one can add members to it as described in the next section.
 
 ### Adding users to a team
 
@@ -27,8 +30,8 @@ The csv file should be a comma seperated text file in the following format:
 
 The moment an user has started the process to upload a csv file, the team tables should be locked for edits and should remain locked until the creation of the teams for the round is completed or the process is cancelled.
 
-The batch file is parsed and verified before actually creating the teams and allocating usres to the teams. The process stops at the first failure and produces an error message showing the detail of the problem. 
-* If the user does not exsit the user should be created first or removed from the current csv.
+The batch file is parsed and verified before actually creating the teams and allocating users to the teams. The process stops at the first failure and produces an error message showing the detail of the problem. Die following are manual actions that can be taken to resolve the problem. 
+* If the user does not exsit the user should be created or should be removed from the current csv.
 * If the user already belongs to a team the entry in the csv should be removed.
 * If the problem is a non-exsiting team, the user has the option to create the team or to stop te process to fix the csv file. If a team is created the system should proceed with the validation process. 
 
