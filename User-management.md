@@ -28,12 +28,10 @@ The upload can be done in two modes:
 * Validate
 
 The user specifies the csv file that should be uploaded. The specified csv file is parsed and verified. The process stops at the first failure and produces an error message showing the detail of the problem. If the entire file passes a list of users that will be created by 'import' is displayed.
- 
-The moment an user has started the process to upload a csv file, the user table should be locked for edits by other and should remain locked until the creation of the users is completed or the process is cancelled.
 
- The displayed users are created once the admin confirmed. 
+* Import
 
-When a new user is created, a OTP password is created for the user. The user gets an OTP via e-mail to login. More detail about passwords is described on the [Authentication] (Authentication) page.
+The same process which is executed by 'validate' is executed. Only this time the users are persisted in the database instead of displayed. The moment the 'import' process is started, the user table should be locked for edits by other users and should remain locked until the 'import' process terminates. When a new user is created, a OTP password is created for the user. The user gets an OTP via e-mail to login. More detail about passwords is described on the [Authentication] (Authentication) page.
 
 More detail about the fields is described on the [User profile] (User profile) page
 
