@@ -25,9 +25,10 @@ The csv file should be a comma seperated text file in the following format:
 
 The upload can be done in two modes:
 
-** Test mode
+* Validate
 
-The user specifies the 
+The user specifies the csv file that should be uploaded.
+ 
 The moment an user has started the process to upload a csv file, the user table should be locked for edits by other and should remain locked until the creation of the users is completed or the process is cancelled.
 
 The batch file is parsed and verified before actually creating the users. The process stops at the first failure and produces an error message showing the detail of the problem. If the entire file passes a list of users that will be created should be displayed. The displayed users are created once the admin confirmed. 
