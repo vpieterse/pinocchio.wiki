@@ -11,11 +11,12 @@ Passwords are saved in encrypted format using the [built-in Jango function] (htt
 The password set/reset activities are explained in the following diagram
 ![Activities regarding password set/reset](https://github.com/teampinocchio/pinocchio/blob/master/wiki/diagrams/passwordActivity.png)
 
-### Using OTP 
-* When an admin [creates a new user] (User management), a OTP is sent to the user using the email specified in the account user profile.
+### Using an OTP 
 
-### Using link
+When an admin [creates a new user] (User management), a OTP is sent to the user using the email specified in the account user profile. Unlike the encrypted link which expires, this password stays valid indefinitely. Using this strategy allows a user-friendly introduction for new users to the system --- their first time enterence to the system is via the ususal login page before being directed to the change password page.  
+
+### Using an encrypted link
 
 * All users may reset their own password. If a user requests to reset his pasword, he gets an e-mail that contains a link that will allow authenticated access to the change password page.
 * A user that has forgotten his password use the same functionality to change his password. All that is needed is his/her username and access to the registered e-mail address where the link is sent.
-* An admin cannot change other users password. Manual communication about the username and registered e-mail should suffice to assist the user in setting his/her passord.
+* An admin cannot change other users password. Manual communication about the username and registered e-mail should suffice to assist the user in setting his/her password.
