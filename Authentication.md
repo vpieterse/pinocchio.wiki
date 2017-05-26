@@ -8,12 +8,14 @@ Passwords are saved in encrypted format using the [built-in Jango function] (htt
 * An OTP can only be used once. After logging in with an OTP, the user is prompted to enter a new password which is saved for future use, before moving on the the appropriate navigation page.
 * When logging in with a SP, the user is presented with the appropriate navigation page
 
-### Set/Reset password activities
-
 The password set/reset activities are explained in the following diagram
 ![Activities regarding password set/reset](https://github.com/teampinocchio/pinocchio/blob/master/wiki/diagrams/passwordActivity.png)
 
-* When an admin [creates a new user] (User management), a OTP is sent to the user
+### Using OTP 
+* When an admin [creates a new user] (User management), a OTP is sent to the user using the email specified in the account user profile.
+
+### Using link
+
 * All users may reset their own password. If a user requests to reset his pasword, he gets an e-mail that contains a link that will allow authenticated access to the change password page.
 * A user that has forgotten his password use the same functionality to change his password. All that is needed is his/her username and access to the registered e-mail address where the link is sent.
 * An admin cannot change other users password. Manual communication about the username and registered e-mail should suffice to assist the user in setting his/her passord.
