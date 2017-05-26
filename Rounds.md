@@ -7,6 +7,10 @@ A round consists of the following detail
 
 A user is associated with a round by being in a team that is associated with the round.
 
+### Creating a new round
+
+Rounds are created by the admin user. When a new round is added, all active users are autmoatically added to the EmptyTeam of the newly created round to enable the team creation in the user-iterface.
+
 ### User interface
 
 The user is presented with a complete list of all rounds in which he is a member of a team associated with the round. For each of these the following should be shown
