@@ -14,9 +14,9 @@ The basic interface is different for users and admins.
 The user should be presented with a list of all teams he/she belongs to. When selecting a team in this interface all details regarding the members in the chosen team is shown. The user cannot edit anything.
 
 #### Admin
-The admin user is presented with an interface listing all rounds. When opening a round it should provide the interface for adding members to a team and removing members from teams. A pane showing all members not in teams for a specific round is always visible. If this list is empty the fact should be stated in a message. 
+The admin user is presented with an interface showing all rounds. When opening a round it should provide the interface for managing the members as described in the remainder of this section. A pane showing all members not in teams for the specific round is always visible. If this list is empty the fact should be stated in a message.
 
-
+The list of all teams are shown at the right. Teams can be opened and closed. Closed means only 
 
 ### Create a new team
 
