@@ -16,7 +16,7 @@ The user should be presented with a list of all teams he/she belongs to. When se
 #### Admin
 The admin user is presented with an interface showing all rounds. When opening a round it should provide the interface for managing the members as described in the remainder of this section. A pane showing all members not in teams for the specific round is always visible. If this list is empty the fact should be stated in a message.
 
-The list of all teams are shown at the right. Teams can be opened and closed. Closed means only 
+The list of all teams are shown at the right. Teams can be opened and closed. When closed, only the name of the team as well as the number of members in the are shown. When open, the member list is shown and functionality to move people into the team or out of the team is provided.
 
 ### Create a new team
 
@@ -29,10 +29,14 @@ A team is associated with a round. Teams can only be created for valid rounds. T
 
 Only registered users that are not yet allocated to a team can be added to a team. To add a user to a team
 1. Select the team by clicking on its name in the teams panel
-2. Select a user in the user list
+2. Click on the > icon to next to the user in the user list to add him/her to the team.
 
 ### Remove a member from a team
 A member is removed simply by clicking on the x icon in the team list where he/she is listed.
+
+
+### Change team members
+Apart from adding and removing members from teams, no other changes are possible. To move a person from one team to another, the admin can remove him/her from the one team and in a next step add him/her to the other team.
 
 ### Allocating a batch of users to teams
 
@@ -54,9 +58,3 @@ The batch file is parsed and verified before actually creating the teams and all
 * The round does not exist: The admin user should have the option to create the round or to stop te process to fix the csv file. If a round is created the system should proceed with the validation process.
 
 If the entire file passes a list of teams and the members that will be added to each team should be displayed. The displayed users are added to the teams once the admin confirmed. 
-
-
-
-### Change team members
-
-The admin can ....
