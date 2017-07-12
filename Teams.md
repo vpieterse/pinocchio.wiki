@@ -10,10 +10,10 @@ The team admin page is accessable only if the person logged in has admin rights.
 
 The basic interface is different for users and admins.
 
-## User
+#### User
 The user should be presented with a list of all teams he/she belongs to. When selecting a team in this interface all details regarding the members in the chosen team is shown. The user cannot edit anything.
 
-## Admin
+#### Admin
 The admin user is presented with an interface listing all rounds. When opening a round it should provide the interface for adding members to a team and removing members from teams. A pane showing all members not in teams for a specific round is always visible. If this list is empty the fact should be stated in a message. 
 
 
