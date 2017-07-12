@@ -22,8 +22,8 @@ The system consists of the following modules:
 
 ### Teams Module
 * CRUD [Rounds](Rounds)
-* CRUD [Teams] (Team Management)
-* View own teams (user)
+* CRUD [Teams](Teams) - (admin)
+* View own [teams](Teams) - (user)
 
 ### Notification Module
 * Alert on round events
