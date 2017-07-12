@@ -20,9 +20,11 @@ Only registered users that are not yet allocated to a team can be added to a tea
 2. Select a user in the user list
 
 ### Remove a member from a team
+A member is removed simply by clicking on the x icon in the team list where he/she is listed.
+
 ### Allocating a batch of users to teams
 
-One can allocate a batch of users to teams via csv upload. Only existing users may be added to teams. If the csv refers to teams that does not exsist, the user should be prompted with an option to create such team.
+One can allocate a batch of users to teams via csv upload. Only existing users may be added to teams. If the csv refers to teams that does not exsist, the user should be prompted with an option to create such team. The same applies to a round that does not exist.
 
 The csv file should be a comma seperated text file in the following format:
  
@@ -34,9 +36,10 @@ The csv file should be a comma seperated text file in the following format:
 The moment an user has started the process to upload a csv file, the team tables should be locked for edits and should remain locked until the creation of the teams for the round is completed or the process is cancelled.
 
 The batch file is parsed and verified before actually creating the teams and allocating users to the teams. The process stops at the first failure and produces an error message showing the detail of the problem. Die following are manual actions that can be taken to resolve the problem. 
-* If the user does not exsit the user should be created or should be removed from the current csv.
-* If the user already belongs to a team the entry in the csv should be removed.
-* If the problem is a non-exsiting team, the user has the option to create the team or to stop te process to fix the csv file. If a team is created the system should proceed with the validation process. 
+* The user does not exsit: The admin should create the user or remove the user from the current csv.
+* The user already belongs to a team: The admin should remove the entry in the csv .
+* The team does not exsit: The admin user should have the option to create the team or to stop te process to fix the csv file. If a team is created the system should proceed with the validation process. 
+* The round does not exist: The admin user should have the option to create the round or to stop te process to fix the csv file. If a round is created the system should proceed with the validation process.
 
 If the entire file passes a list of teams and the members that will be added to each team should be displayed. The displayed users are added to the teams once the admin confirmed. 
 
