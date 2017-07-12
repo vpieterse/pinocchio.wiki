@@ -10,8 +10,8 @@ The system consists of the following modules:
 
 ### User Module
 * [Authentication](Authentication)
-* [Navigation Page](Navigation) 
-* [User profile](User profile)
+* [Navigation page](Navigation) 
+* [User profile page](Profile)
 * CRUD [users](User Management)
 
 ### Survey Module
