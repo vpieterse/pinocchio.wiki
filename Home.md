@@ -1,4 +1,4 @@
-Welcome to the pinocchio wiki! Pinochhio is team peer evaluation system.
+Welcome to the pinocchio wiki! Pinochhio is a team peer evaluation system.
 
 In courses where students are required to work in teams to complete tasks, the outcome of peer evaluations can be used as a scoring mechanism in combination with other scores or to scale scores according to contribution. It may also be  used to gather information from students and provide feedback to students; determine team-members' contributions, and establish students' perspectives on their team experience.
 
@@ -15,7 +15,7 @@ The system consists of the following modules:
 * CRUD [users] (User Management)
 
 ### Survey Module
-* CRUD Quenstions 
+* CRUD Questions 
 * CRUD Questionnaires 
 * [View a survey] (Surveys)
 * [Respond to a survey]
