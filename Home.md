@@ -21,7 +21,7 @@ The system consists of the following modules:
 * [Respond to a survey]
 
 ### Teams Module
-* CRUD Rounds (admin)
+* CRUD [Rounds](Rounds)
 * CRUD [Teams] (Team Management)
 * View own teams (user)
 
