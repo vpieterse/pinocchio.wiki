@@ -1,10 +1,22 @@
 The team admin page is accessable only if the person logged in has admin rights. It provides access to the following functionality
 
+* View teams
 * Create a new team
 * Add users to an existing team
 * Remove a member from a team
 * Move members between teams
-* View teams
+
+### View teams
+
+The basic interface is different for users and admins.
+
+## User
+The user should be presented with a list of all teams he/she belongs to. When selecting a team in this interface all details regarding the members in the chosen team is shown. The user cannot edit anything.
+
+## Admin
+The admin user is presented with an interface listing all rounds. When opening a round it should provide the interface for adding members to a team and removing members from teams. A pane showing all members not in teams for a specific round is always visible. If this list is empty the fact should be stated in a message. 
+
+
 
 ### Create a new team
 
@@ -43,9 +55,7 @@ The batch file is parsed and verified before actually creating the teams and all
 
 If the entire file passes a list of teams and the members that will be added to each team should be displayed. The displayed users are added to the teams once the admin confirmed. 
 
-### Show teams
 
-The admin user is presented with ....
 
 ### Change team members
 
