@@ -14,8 +14,8 @@ The basic interface is different for users and admins.
 The user should be presented with a list of all teams he/she belongs to. When selecting a team in this interface all details regarding the members in the chosen team is shown. 
 
 The user cannot change any any data but should be able to perform the following actions:
-     + Open the personal [profile page](Pofile) of any member 
-     + Download the contact details of all the members of the team to a csv file
+* Open the personal [profile page](Pofile) of any member 
+* Download the contact details of all the members of the team to a csv file
 
 #### Admin
 The admin user is presented with an interface showing all rounds. When opening a round it should provide the interface for managing the members as described in the remainder of this section. A pane showing all members not in teams for the specific round is always visible. If this list is empty the fact should be stated in a message.
