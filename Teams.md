@@ -55,10 +55,10 @@ The csv file should be a comma seperated text file in the following format:
 
 The moment an user has started the process to upload a csv file, the team tables should be locked for edits and should remain locked until the creation of the teams for the round is completed or the process is cancelled.
 
-The batch file is parsed and verified before actually creating the teams and allocating users to the teams. The process stops at the first failure and produces an error message showing the detail of the problem. Die following are manual actions that can be taken to resolve the problem. 
-* The user does not exsit: The admin should create the user or remove the user from the current csv.
-* The user already belongs to a team: The admin should remove the entry in the csv .
-* The team does not exsit: The admin user should have the option to create the team or to stop te process to fix the csv file. If a team is created the system should proceed with the validation process. 
-* The round does not exist: The admin user should have the option to create the round or to stop te process to fix the csv file. If a round is created the system should proceed with the validation process.
+The input file is parsed and verified before actually committing the data to the database. The process stops at the first failure and produces an error message showing the detail of the problem. Die following describe the system behaviour as well as manual actions that can be taken to resolve the problem when the paring fails: 
+* The user does not exsit: The system halts. The admin should create the user or remove the user from the current csv and repeat the parse process from scratch.
+* The user already belongs to a team: The system halts. The admin should remove the entry in the csv and repeat the parse process from scratch.
+* The team does not exsit: The system prompts the admin user to confirm that the team should be added. If the admin user confirms, the system should proceed with the validation process. If the admin user does not confirm, the systetm should halt. The admin can make corrections to the  csv and repeat the parse process from scratch.
+* The round does not exist: The system prompts the admin user to confirm that the round should be created. If the admin user confirms, the system should present the interface to create the round andafter returning, proceed with the validation process.  If the admin user does not confirm, the systetm should halt. The admin can make corrections to the  csv and repeat the parse process from scratch. 
 
-If the entire file passes a list of teams and the members that will be added to each team should be displayed. The displayed users are added to the teams once the admin confirmed. 
+If the entire file passes a list of teams and the members that will be added to each team should be displayed. The displayed users are added to the teams once the admin confirms. 
