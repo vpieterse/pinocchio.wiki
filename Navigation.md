@@ -8,7 +8,6 @@ When a user has successfully logged in he can navigate to perform any of the fol
 When a round is selected a user can select to perform the following actions
 
 * View a list of the team members of his team for the round by accessing a [team viewer](Teams) 
-* Open the personal [profile page](Pofile) of any member (read only)
 * Open the [survey](Surveys) for the round
   
 ### Navigation page for admins
