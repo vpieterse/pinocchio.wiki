@@ -12,11 +12,11 @@ When a round is selected a user can select to perform the following actions
   
 ### Navigation page for admins
 
-When an admin has successfully logged in he can navigate view and edit all of the following
+When an admin has successfully logged in he can navigate to the following
 
-* [Users] (User management)
-* [Profiles] (User profile) of any user
-* [Rounds] (Round manager) 
-* [Teams] (Team builder)
-* [Questions] (Question bank)
-* [Surveys] (Surveys) for the round
+* [User management page](Users)
+* [User profile pages](Profiles) of himslef/herself or any user
+* [Round manager](Rounds) 
+* [Team builder](Teams)
+* [Question bank](Questions)
+* [Survey manager](Surveys)
