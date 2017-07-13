@@ -17,7 +17,7 @@ The system consists of the following modules:
 ### Survey Module
 * CRUD Questions 
 * CRUD Questionnaires
-* CRUD [Rounds](Rounds) - A round is an instance of a survey. i.e. a team associated with a questoinnaire. 
+* CRUD [Rounds](Rounds) - A round is an instance of a survey. i.e. a team paired with a questoinnaire. 
 * [Respond to a survey](Surveys)
 
 ### Teams Module
