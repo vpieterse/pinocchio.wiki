@@ -1,4 +1,4 @@
-The user admin page is accessable only if the person logged in has admin rights. It provides access to the following functionality
+The user management page is accessable only if the person logged in has admin rights. It provides access to the following functionality
 
 * Create users
 * Read users
