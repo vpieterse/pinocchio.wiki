@@ -2,11 +2,7 @@ The answers which users had entered to answer the questions in a survey can be d
 
 Answers to questions are saved in a model with the following fields:
 * **ReponseID** - A unique number automatically assigned to a response.
-* **Answer** - This is the actual answer. Depending on the question type this may be any one of the following:
-     + an integer
-     + a real value
-     + a word or short sentence
-     + a memo. i.e free form text which may include anything. 
+* **Answer** - This is the actual answer. It may be differnt things depending on the question type. 
 * **QuestionID** - The question id number which was assigned to a question when it was created.
 * **LabelID** - Some qustions have labels. This is the label id number which was assigned to a label for a question  when it was created.
 * **RoundID** - The id which was assigned to the round when it was created.
