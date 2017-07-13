@@ -15,7 +15,7 @@ When a round is selected a user can select to perform the following actions
 When an admin has successfully logged in he can navigate to the following
 
 * [User management page](Users)
-* [User profile pages](Profiles) of himslef/herself or any user
+* [User profile pages](Profile) of himslef/herself or any user
 * [Round manager](Rounds) 
 * [Team builder](Teams)
 * [Question bank](Questions)
