@@ -1,5 +1,3 @@
-# Exporting
-
 The answers which users had entered to answer the questions in a survey can be downloaded as a simple csv file.
 
 Answers to questions are saved in a model with the following fields:
@@ -8,14 +6,16 @@ Answers to questions are saved in a model with the following fields:
 * **QuestionLabel** - The label which was assigned to a question when it was created.
 * **Repondent** - The userID  of the user who answered the question.
 * **QuestionField** - Depending on the type of question this could be one of the following:
- + the UserID of member of the team who is reviewed
- + a text specifier 
- + empty
+     + the UserID of member of the team who is reviewed
+     + a text specifier 
+     + empty
 * **Answer** - This is the actual answer. Depending on the question type this may be any one of the following:
- + an integer
- + a real value
- + a word or short sentence
- + a memo. i.e free form text which may include anything which the answer user TinyMCE allows the user to enter. This is typically HTML code which is automatically quoted by the django API for converting to csv. 
+     + an integer
+     + a real value
+     + a word or short sentence
+     + a memo. i.e free form text which may include anything. 
+
+This answers are save in the databse as HTML code. It may thus  (which may include commas, semi-colons, quotes, etc.). For this reason the whole reponse is quoted with double quotes. If the reponse itself contains double quotes it is escaped using   
 
 When data is exported it is associated with a specific round. 
 
