@@ -9,20 +9,10 @@ A user is associated with a round by being in a team that is associated with the
 
 ### Creating a new round
 
-Rounds are created by the admin user. When a new round is added, all active users are autmoatically added to the EmptyTeam of the newly created round to enable the team creation in the user-iterface.
+Rounds are created by the admin user. After a new round is added, users have to be added to teams for the round to grant them access to the questionnaire associated with the round.
 
-### User interface
-
-The user is presented with a complete list of all rounds in which he is a member of a team associated with the round. For each of these the following should be shown
-* The description of the round
-* The due date of the round
-* The status as recorded in the team entry for the user
-* A link to view all the members of his/her team associated with the round.
-
-If the round is active (current date is between starting time and ending time of the round) the user should be able to navigate to the associated questionnaire
-
-### Admin interface
-
+### Interfaces
+#### Admin interface
 The admin user is presented with a complete list of all rounds. For each of these the following should be shown.
 * Round description - can edit
 * Starting date - can edit
@@ -33,3 +23,12 @@ The admin user is presented with a complete list of all rounds. For each of thes
     + can navigate to an edit page to edit the questionnaire
     + can select another questionaire
     + can create a new questionnaire. If this option is executed, it should automatically be associated with the round.
+#### User interface
+
+The user is presented with a complete list of all rounds in which he is a member of a team associated with the round. For each of these the following should be shown
+* The description of the round
+* The due date of the round
+* The status as recorded in the team entry for the user
+* A link to view all the members of his/her team associated with the round.
+* A link to the questionnaire. This link should only be clickable if the round is active i.e. the current date is between starting time and ending time of the round.
+
