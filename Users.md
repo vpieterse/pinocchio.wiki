@@ -9,7 +9,7 @@ The user management page is accessable only if the person logged in has admin ri
 
 It is not possible for a user to register himself. All users has to be created by an admin user.
 
-One can create a single user by typing in all the neccessary fields required for the user profile using a dialog page. The form should verify that all required fields have data and then create the user. A OTP is automatically e-mailed to the e-mail address specified for the user. If the e-mail is invalid the user will simply not receive the mail. An admin user will be able to update the e-mail address using the interface to update user details and instruct the user about the username and e-mail address and instruct him/her to use the forgot password functionality.
+One can create a single user by typing in all the neccessary fields required for the user profile using a dialog page. The form should verify that all required fields have data and then create the user. A OTP is automatically e-mailed to the e-mail address specified for the user (The code for this is in peer_review/view/userFunctions.py). If the e-mail is invalid the user will simply not receive the mail. An admin user will be able to update the e-mail address using the interface to update user details and instruct the user about the username and e-mail address and instruct him/her to use the forgot password functionality.
 
 ### Create a batch of users
 
@@ -31,7 +31,7 @@ The user specifies the csv file that should be uploaded. The specified csv file 
 
 * Import
 
-The same process which is executed by 'validate' is executed. Only this time the users are persisted in the database instead of displayed. The moment the 'import' process is started, the user table should be locked for edits by other users and should remain locked until the 'import' process terminates. When a new user is created, a OTP password is created for the user. The user gets an OTP via e-mail to login. More detail about passwords is described on the [Authentication] (Authentication) page.
+The same process which is executed by 'validate' is executed. Only this time the users are persisted in the database instead of displayed. The moment the 'import' process is started, the user table should be locked for edits by other users and should remain locked until the 'import' process terminates. When a new user is created, a OTP password is created for the user (The code for this is in peer_review/view/userFunctions.py). The user gets an OTP via e-mail to login. More detail about passwords is described on the [Authentication] (Authentication) page.
 
 More detail about the fields is described on the [User profile] (User profile) page
 
