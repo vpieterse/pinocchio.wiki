@@ -49,7 +49,7 @@ One can allocate a batch of users to teams via csv upload. Only existing users m
 The csv file should be a comma seperated text file in the following format:
  
 > A header row with the following names in this order:
-> RoundName, TeamName, UserName
+> round_name, team_name, user_id
 
 > Any number of rows with values for each of the mentioned fields. All values are required.
 
