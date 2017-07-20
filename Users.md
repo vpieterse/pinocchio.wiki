@@ -46,3 +46,5 @@ Admins may update all fields of any user. A user may, however, only update his/h
 When a user is selected to be updated a dialog, populated with the current values of all fields, opens. The user can edit any of the presented fields and save the changes. Changing of the status of a user can only be performed by an admin. The type of user should be specified using a dropdown list.
 
 ### Delete users
+
+![Delete User Activiy Diagram](https://github.com/teampinocchio/pinocchio/blob/master/wiki/diagrams/deleteUserActivity.png)
