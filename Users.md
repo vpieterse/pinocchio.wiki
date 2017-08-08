@@ -43,7 +43,9 @@ The admin user is presented with a list of users that can be sorted, searched an
 
 Admins may update all fields of any user. A user may, however, only update his/her own record.
 
-When a user is selected to be updated a dialog, populated with the current values of all fields, opens. The user can edit any of the presented fields and save the changes. Changing of the status of a user can only be performed by an admin. The type of user should be specified using a dropdown list.
+When a single user is selected to be updated a dialog, populated with the current values of all fields, opens. The user can edit any of the presented fields and save the changes. Changing of the status of a user can only be performed by an admin. The type of user should be specified using a dropdown list.
+
+It should be possible to change the status of multiple users. 
 
 ### Delete users
 
