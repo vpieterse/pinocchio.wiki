@@ -47,4 +47,8 @@ When a user is selected to be updated a dialog, populated with the current value
 
 ### Delete users
 
+The following diagram shows the program flow to delete a single user.
+
 ![Delete User Activiy Diagram](https://github.com/teampinocchio/pinocchio/blob/master/wiki/diagrams/deleteUserActivity.png)
+
+If multiple users are selected for deletion, the user should have an option to confirm the deletion of all selected users instead of having to click 'yes' on each.
