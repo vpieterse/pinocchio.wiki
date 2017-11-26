@@ -1,13 +1,13 @@
 ### Model
 
-A survey is a questoinnaire. It typically consists of questions saved in a [question bank](Questoins). Different types of questions can be used, for example multiple choice, single field or paragraph. Read more about questions, question types on the [questions](Questions) page. A questionnaire is a set of questions in a specified order.
+A survey is a questionnaire. It typically consists of questions saved in a [question bank](Questions). Different types of questions can be used, for example multiple choice, single field or paragraph. Read more about questions, question types on the [questions](Questions) page. A questionnaire is a set of questions in a specified order.
 
-A questoinnaire is associated with zero or more rounds. If the current date is within the scope of the dates specified in an associated round, the questoinnaire is active for the users in that active round. 
+A questionnaire is associated with zero or more rounds. If the current date is within the scope of the dates specified in an associated round, the questionnaire is active for the users in that active round. 
 
 ### User interface
 
-A user can only access a questionnaire if it is associated with a round that is active for the user.  When a questoinnaire is active for the particular user, the questoinnaire will be opened in edit mode.
-When a questionaire is opened the user's responses that were previously saved are loaded. For each question, the most recent response (if any) which were saved is shown.
+A user can only access a questionnaire if it is associated with a round that is active for the user.  When a questionnaire is active for the particular user, the questionnaire will be opened in edit mode.
+When a questionnaire is opened the user's responses that were previously saved are loaded. For each question, the most recent response (if any) which were saved is shown.
 
 In this mode the user can do the following:
 
