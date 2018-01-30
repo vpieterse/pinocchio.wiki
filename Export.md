@@ -23,6 +23,6 @@ When data is exported it is associated with a specific round. The following deta
      + a word or short sentence
      + a memo. i.e free form text which may include anything.
 
-Thes answers are saved in the databse as HTML code. It may thus include commas, semi-colons, quotes, etc. For this reason all data are saved in the file quoted with double quotes. If the reponse itself contains double quotes it is saved as a pair of double quotes. 
+These answers are saved in the database as HTML code. It may thus include commas, semi-colons, quotes, etc. For this reason all data are saved in the file quoted with double quotes. If the response itself contains double quotes it is saved as a pair of double quotes. 
 
 Because of the way the survey is implemented to allow users to edit their answers and roll back to old answers, multiple answers to the same question + field pair by one user may exist in the database. When exporting the admin user must have the option to export everything including previous versions of answers, or only the latest.
