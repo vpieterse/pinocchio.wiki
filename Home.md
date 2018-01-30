@@ -25,7 +25,7 @@ The system consists of the following modules:
 * View own [teams](Teams) - (user)
 
 ### Notification Module
-* Alert on round events - not implemeneted
+* Alert on round events - not implemeneted. See [Alerts](Alerts)
 * OTP When account is created. See [authentication](Authentication)
 * Reset password link when "forgot password" is clicked. See [authentication](Authentication)
 
