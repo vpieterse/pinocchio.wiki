@@ -27,10 +27,6 @@ The following should be possible in terms of the questionnaire associated with t
 * can navigate to an edit page to edit the questionnaire
 * can select another questionnaire
 * can create a new questionnaire.  If this option is executed, it should automatically be associated with the round.
-* The following should be possible in terms of the questionnaire associated with the round from an admin point of view 
-+ can navigate to an edit page to edit the questionnaire
-+ can select another questionnaire
-+ can create a new questionnaire.  If this option is executed, it should automatically be associated with the round.
 
 Once the **starting time** of a round has expired the questionnaire should be locked. This means that the content of the questionnaire should not be changed one the round has started. Read more in [Questionnaires](Surveys)  
 
