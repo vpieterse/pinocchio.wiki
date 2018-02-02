@@ -20,12 +20,17 @@ The admin user is presented with a complete list of all rounds. For each of thes
 * Starting date - can edit
 * Ending date - can edit
 * Can navigate directly to the teams page associated with the round.
-* Questionnaire:
-    The following should be possible in terms of the questionnaire associated with the round 
+* Questionnaire
+
+#### Questionnaire
+The following should be possible in terms of the questionnaire associated with the round 
     + can navigate to an edit page to edit the questionnaire
-    + can select another questionaire
+    + can select another questionnaire
     + can create a new questionnaire. If this option is executed, it should automatically be associated with the round.
-#### User interface
+
+Once the **starting date** of a round has expired the questionnaire should be locked. This means that the content of the questionnaire should not be changed one the round has started. Read more in   
+
+#### User interfaces
 
 The user is presented with a complete list of all rounds in which he is a member of a team associated with the round. For each of these the following should be shown
 * The description of the round
