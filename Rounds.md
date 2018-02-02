@@ -22,15 +22,9 @@ The admin user is presented with a complete list of all rounds. For each of thes
 * Can navigate directly to the teams page associated with the round.
 * Questionnaire
 
-#### Questionnaire
-The following should be possible in terms of the questionnaire associated with the round 
-    + can navigate to an edit page to edit the questionnaire
-    + can select another questionnaire
-    + can create a new questionnaire. If this option is executed, it should automatically be associated with the round.
+Once the **starting date** of a round has expired the questionnaire should be locked. This means that the content of the questionnaire should not be changed one the round has started. Read more in [Questionnaires](Surveys)  
 
-Once the **starting date** of a round has expired the questionnaire should be locked. This means that the content of the questionnaire should not be changed one the round has started. Read more in   
-
-#### User interfaces
+#### User interface
 
 The user is presented with a complete list of all rounds in which he is a member of a team associated with the round. For each of these the following should be shown
 * The description of the round
@@ -38,4 +32,10 @@ The user is presented with a complete list of all rounds in which he is a member
 * The status as recorded in the team entry for the user
 * A link to view all the members of his/her team associated with the round.
 * A link to the questionnaire. This link should only be clickable if the round is active i.e. the current date is between starting time and ending time of the round.
+
+### Questionnaire
+The following should be possible in terms of the questionnaire associated with the round from an admin point of view 
+    + can navigate to an edit page to edit the questionnaire
+    + can select another questionnaire
+    + can create a new questionnaire. If this option is executed, it should automatically be associated with the round.
 
