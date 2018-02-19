@@ -13,7 +13,7 @@ The password set/reset activities are explained in the following diagram
 
 ### Using an OTP 
 
-When an admin [creates a new user] (User management), a OTP is sent to the user using the email specified in the account user profile. Unlike the encrypted link which expires, this password stays valid indefinitely. Using this strategy allows a user-friendly introduction for new users to the system --- their first time enterence to the system is via the ususal login page before being directed to the change password page.  
+When an admin [creates a new user](Users), a OTP is sent to the user using the email specified in the account user profile. Unlike the encrypted link which expires, this password stays valid indefinitely. Using this strategy allows a user-friendly introduction for new users to the system --- their first time enterence to the system is via the ususal login page before being directed to the change password page.  
 
 ### Using an encrypted link
 
