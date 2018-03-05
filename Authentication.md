@@ -13,6 +13,6 @@ The password set/reset activities are explained in the following diagram
 
 ### Using an encrypted link
 
-* All users may reset their own password. If a user requests to reset his pasword, he gets an e-mail that contains a link that will allow authenticated access to the change password page.
-* A user that has forgotten his password use the same functionality to change his password. All that is needed is his/her username and access to the registered e-mail address where the link is sent.
+* All users may reset their own password. If a user requests to reset his password, he is already authenticated and can therefore be directly directed to the change password page.
+* A user that has forgotten his password use the same functionality to change his password. All that is needed is his/her username and access to the registered e-mail address where the link is sent. Using the encrypted link authenticates the user and can then be directed to the change password page.
 * An admin cannot change other users password. Manual communication about the username and registered e-mail should suffice to assist the user in setting his/her password.
