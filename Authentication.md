@@ -9,7 +9,7 @@ Passwords are saved in encrypted format using the [built-in Jango function] (htt
 * When logging in with a SP, the user is presented with the appropriate navigation page
 
 The password set/reset activities are explained in the following diagram
-![Activities regarding password set/reset](https://github.com/teampinocchio/pinocchio/blob/master/wiki/diagrams/passwordActivity.png)
+![Activities regarding password set/reset](https://github.com/teampinocchio/pinocchio/blob/master/wiki/diagrams/Passwordactivity.png)
 
 ### Using an OTP 
 
