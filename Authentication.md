@@ -1,6 +1,6 @@
 A user uses his user name and password to log in. Both these are part of a [user record](Profile).  
 
-The user name is an *unique* character string that is used for identifying users in the system. Any alhpha numerical string may be used. The user name has minimum length 1 and maximum length 20 and is specified with the following regular expression: [0-9a-zA-Z]{1,20}. Note that underscore may not be used in a user name. Samples of user names are personnel numbers, passport numbers, ID numbers, student numbers or user specified code names. A user name is assigned when a user is created and is never changed.
+The user name is an *unique* character string that is used for identifying users in the system. Any alhpha numerical string may be used. The user name has minimum length 1 and maximum length 20 and is specified with the following regular expression: [0-9a-zA-Z]{1,20}. Note that underscore, dash, dot and other punctuation may not be used in a user name. Samples of user names are personnel numbers, passport numbers, ID numbers, student numbers or user specified code names. A user name is assigned when a user is created and is never changed.
 
 Passwords are saved in encrypted format using the [built-in Jango function] (https://docs.djangoproject.com/en/1.9/topics/auth/passwords/). 
 
