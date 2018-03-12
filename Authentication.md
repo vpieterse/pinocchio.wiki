@@ -7,6 +7,9 @@ Passwords are saved in encrypted format using the [built-in Jango function] (htt
 The password set/reset activities are explained in the following diagram
 ![Activities regarding password set/reset](https://github.com/teampinocchio/pinocchio/blob/master/wiki/diagrams/Passwordactivity.png) 
 
+### New users
+When a new user is created, the specified e-mail address is used to automatically send an encrypted password link along with an appropriate message to welcome the user to Pinocchio. The link is valid for seven days. On arrival at Pinocchio, the user is presented with a page to set a password before moving on to the appropriate landing page.
+
 ### Login
 * When logging in with a valid password, the user is presented with the appropriate navigation page
 * All users may reset their own password when logged in. If a user requests to reset his password, he is already authenticated and can therefore be directly directed to the change password page.
