@@ -15,7 +15,7 @@ One can create a single user by typing in all the neccessary fields required for
 
 One can create a batch of users via csv upload. All users that are created in the batch will be normal users. If some should be admin, one can change their status later via the interface to edit user details. 
 
-The csv file should be a comma separated text file in the following format:
+The csv file should be a comma separated text file in UTF-8 encoding in the following format:
  
 > A header row with the following names in this order:
 
