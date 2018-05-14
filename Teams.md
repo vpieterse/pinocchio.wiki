@@ -13,20 +13,20 @@ The basic interface is different for users and admins.
 #### User
 The user should be presented with a list of all teams he/she belongs to. When selecting a team in this interface all details regarding the members in the chosen team is shown. 
 
-The user cannot change any any data but should be able to perform the following actions:
+The user cannot change any data but should be able to perform the following actions:
 * Open the personal [profile page](Pofile) of any member 
 * Download the contact details of all the members of the team to a csv file
 
 #### Admin
 The admin user is presented with an interface showing all rounds. When opening a round it should provide the interface for managing the members as described in the remainder of this section. A pane showing all members not in teams for the specific round is always visible. If this list is empty the fact should be stated in a message.
 
-The list of all teams are shown at the right. Teams can be opened and closed. When closed, only the name of the team as well as the number of members in the are shown. When open, the member list is shown and functionality to move people into the team or out of the team is provided.
+The list of all teams are shown at the right. Teams can be opened and closed. One team at a time can be opened. When opened, the member list is shown and functionality to move people into the team or out of the team is provided. When closed, only the name of the team as well as the number of members in the are shown. The list of teams should be filterable.
 
 ### Create a new team
 
 A team is associated with a round. Teams can only be created for valid rounds. To create a team:
-1. Select the round from the dropdown list of exsiting rounds or create a new round by clicking on the + button next to the dropdown list of rounds and fill in the details.
-2. In the teams panel click the + next to Add and provide a name for the team
+1. Select the round from the dropdown list of exsiting rounds or create a new round by clicking on the + button next to the dropdown list of rounds and fill in the details. The dates may be left empty.
+2. In the teams panel click the + next to Add and provide a name for the team.
 3. Once the team exsists one can add members to it as described in the next section.
 
 ### Adding users to a team
