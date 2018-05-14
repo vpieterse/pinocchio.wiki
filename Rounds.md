@@ -26,7 +26,7 @@ Once the **starting time** of a round has expired the questionnaire associated w
 ### Interfaces
 #### User interface
 
-The user is presented with a complete list of all rounds in which he is a member of a team associated with the round. For each of these the following should be shown
+The user is presented with a complete list of all rounds with valid starting dates *and* non-empty questionnaire, in which he is a member of a team associated with the round. For each of these the following should be shown
 * The description of the round
 * The due date of the round
 * The status as recorded in the team entry for the user
@@ -34,15 +34,9 @@ The user is presented with a complete list of all rounds in which he is a member
 * A link to the questionnaire. This link should only be clickable if the round is active i.e. the current date is between starting time and ending time of the round.
 
 #### Admin interface
-The admin user is presented with a complete list of all rounds. For each of these the following should be shown.
+The admin user is presented with a complete list of all rounds including those with empty starting dates and/or empty questionnaire. For each of these the following should be shown.
 * Round description - can edit
 * Starting date - can edit
 * Ending date - can edit
 * Can navigate directly to the teams page associated with the round.
 * Can control the questionnaire
-
- 
-
-
-
-
