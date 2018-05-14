@@ -1,4 +1,4 @@
-A round is an instance of a survey. i.e. a team paired with a questoinnaire.
+In essence a round is an instance of a survey. It is, however, possible to have a round which is an instance of an empty survey.
 
 ### Model
 A round consists of the following detail
